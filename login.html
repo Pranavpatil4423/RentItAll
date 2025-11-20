@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | RentItAll</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #4CAF50, #2E8B57);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .login-box {
+      background: #fff;
+      width: 350px;
+      padding: 2rem;
+      border-radius: 1.2rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 1.2rem;
+      font-size: 1.8rem;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 0.8rem;
+      margin: 0.6rem 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 0.8rem;
+      background: #4CAF50;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 0.8rem;
+    }
+
+    .login-box button:hover {
+      background: #45a049;
+    }
+
+    .link {
+      display: block;
+      margin-top: 1rem;
+      text-align: center;
+    }
+
+    .otp-btn {
+      background: #007bff;
+      margin-top: 0.3rem;
+    }
+
+    .otp-btn:hover {
+      background: #0069d9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-box">
+    <h2>Welcome to RentItAll</h2>
+
+    <form id="loginForm">
+      <input type="email" id="loginEmail" placeholder="Email" required>
+      <input type="password" id="loginPassword" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+
+    <button class="otp-btn" id="otpLoginBtn">Login via OTP</button>
+
+    <a href="signup.html" class="link">Don't have an account? Sign up</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
